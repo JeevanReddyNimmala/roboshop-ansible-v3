@@ -1,0 +1,14 @@
+# ansible_user: ec2-user
+# ansible_password: DevOps321
+
+
+
+mongodb_host: mongodb.jsrgroup.online
+redis_host: redis.jsrgroup.online
+catalogue_host: catalogue.jsrgroup.online
+mysql_host: mysql.jsrgroup.online
+cart_host: cart.jsrgroup.online 
+user_host: user.jsrgroup.online
+shipping_host: shipping.jsrgroup.online
+payment_host: payment.jsrgroup.online
+rabbitmq_host:  rabbitmq.jsrgroup.online
