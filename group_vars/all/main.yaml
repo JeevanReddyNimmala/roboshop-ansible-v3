@@ -3,12 +3,12 @@
 
 
 
-mongodb_host: mongodb.jsrgroup.online
-redis_host: redis.jsrgroup.online
-catalogue_host: catalogue.jsrgroup.online
-mysql_host: mysql.jsrgroup.online
-cart_host: cart.jsrgroup.online 
-user_host: user.jsrgroup.online
-shipping_host: shipping.jsrgroup.online
-payment_host: payment.jsrgroup.online
-rabbitmq_host:  rabbitmq.jsrgroup.online
+mongodb_host: mongodb-{{ env }}.jsrgroup.online
+redis_host: redis-{{ env }}.jsrgroup.online
+catalogue_host: catalogue-{{ env }}.jsrgroup.online
+mysql_host: mysql-{{ env }}.jsrgroup.online
+cart_host: cart-{{ env }}.jsrgroup.online 
+user_host: user-{{ env }}.jsrgroup.online
+shipping_host: shipping-{{ env }}.jsrgroup.online
+payment_host: payment-{{ env }}.jsrgroup.online
+rabbitmq_host:  rabbitmq-{{ env }}.jsrgroup.online
