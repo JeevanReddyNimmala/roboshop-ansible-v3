@@ -21,5 +21,13 @@
   #     check_implicit_admin: yes
   #     state: present
 
+  - name: Install boto3 and botocore into Ansible Python environment
+    ansible.builtin.pip:
+      name:
+        - boto3
+        - botocore
+      state: present
+      executable: pip3.9
+
   - name: Set root password for MySQL
     ansible.builtin.command: "mysql_secure_installation --set-root-pass {{ vault_mysql_root_password }}"
