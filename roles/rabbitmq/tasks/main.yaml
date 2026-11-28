@@ -29,6 +29,15 @@
   #   failed_when: "'already exists' not in rabbitmq_user.stderr and rabbitmq_user.rc != 0"
   #   changed_when: "'already exists' not in rabbitmq_user.stderr and rabbitmq_user.rc == 0"
 
+  - name: Install boto3 and botocore into Ansible Python environment
+    ansible.builtin.pip:
+      name:
+        - boto3
+        - botocore
+      state: present
+      executable: pip3.9
+
+
   - name: Create RabbitMQ user and set password
     community.rabbitmq.rabbitmq_user:
       user: "{{ rabbitmq_user }}"
