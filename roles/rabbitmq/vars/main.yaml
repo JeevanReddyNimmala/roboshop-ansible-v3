@@ -1,2 +1,2 @@
-rabbitmq_user: "{{ lookup('amazon.aws.ssm_parameter', '/roboshop/' + env + '/rabbitmq/user', region='us-east-1') }}"
-rabbitmq_password: "{{ lookup('amazon.aws.ssm_parameter', '/roboshop/' + env + '/rabbitmq/password', region='us-east-1') }}"
+rabbitmq_user: "{{ lookup('amazon.aws.ssm_parameter', '/roboshop/' + dev + '/rabbitmq/user', region='us-east-1') }}"
+rabbitmq_password: "{{ lookup('amazon.aws.ssm_parameter', '/roboshop/' + dev + '/rabbitmq/password', region='us-east-1') }}"
