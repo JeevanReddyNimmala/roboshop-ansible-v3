@@ -30,4 +30,4 @@
       executable: pip3.9
 
   - name: Set root password for MySQL
-    ansible.builtin.command: "mysql_secure_installation --set-root-pass {{ vault_mysql_root_password }}"
+    ansible.builtin.command: "mysql_secure_installation --set-root-pass {{ mysql_root_password }}"
