@@ -1,14 +1,19 @@
 # ansible_user: ec2-user
 # ansible_password: DevOps321
 
+mysql_root_password: Roboshop@1
+rabbitmq_user: roboshop
+rabbitmq_pass: roboshop123
+shipping_db_user: shipping
+shipping_db_pass: Roboshop@1 
 
-
+domain: jsrgroup.online
 mongodb_host: mongodb-{{ env }}.jsrgroup.online
 redis_host: redis-{{ env }}.jsrgroup.online
-catalogue_host: catalogue-{{ env }}.jsrgroup.online
+catalogue_host: catalogue.backend-alb-{{ env }}.jsrgroup.online
 mysql_host: mysql-{{ env }}.jsrgroup.online
 cart_host: cart-{{ env }}.jsrgroup.online 
-user_host: user-{{ env }}.jsrgroup.online
-shipping_host: shipping-{{ env }}.jsrgroup.online
-payment_host: payment-{{ env }}.jsrgroup.online
+user_host: user.backend-alb-{{ env }}.jsrgroup.online
+shipping_host: shipping.backend-alb-{{ env }}.jsrgroup.online
+payment_host: payment.backend-alb-{{ env }}.jsrgroup.online
 rabbitmq_host:  rabbitmq-{{ env }}.jsrgroup.online
