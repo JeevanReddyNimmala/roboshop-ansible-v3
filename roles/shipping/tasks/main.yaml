@@ -29,9 +29,13 @@
 
     
 
-- name: create app user in mysql
-  shell: mysql -h "{{  mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/app-user.sql
+# - name: create app user in mysql
+#   shell: mysql -h "{{  mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/app-user.sql
    
+- name: create app user in mysql
+  ansible.builtin.shell: mysql -h "{{ mysql_host }}" -u root -p"{{ mysql_root_password }}" < /app/db/app-user.sql
+  when: (cities_count.rc is defined and cities_count.rc != 0) or (cities_count.stdout is defined and cities_count.stdout | int == 0)
+
 
 - name: systemd  setup
   include_role:
