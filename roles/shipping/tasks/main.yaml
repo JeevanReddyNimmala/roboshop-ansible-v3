@@ -19,9 +19,14 @@
       msg: "{{ cities_count }}"   
    
 
+# - name: load the data into ansible
+#   shell: mysql -h "{{  mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/master-data.sql
+#   when: cities_count.rc !=0 or cities_count.stdout | int == 0 
+
 - name: load the data into ansible
-  shell: mysql -h "{{  mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/master-data.sql
-  when: cities_count.rc !=0 or cities_count.stdout | int == 0 
+  ansible.builtin.shell: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/master-data.sql
+  when: (cities_count.rc is defined and cities_count.rc != 0) or (cities_count.stdout is defined and cities_count.stdout | int == 0)
+
     
 
 - name: create app user in mysql
