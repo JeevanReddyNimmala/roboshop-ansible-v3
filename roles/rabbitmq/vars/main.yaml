@@ -1,2 +1,3 @@
-rabbitmq_user: "{{ lookup('amazon.aws.aws_ssm', '/roboshop/{{ env }}/rabbitmq_user', decrypt=True, region='us-east-1') }}"
-rabbitmq_password: "{{ lookup('amazon.aws.aws_ssm', '/roboshop/{{ env }}/rabbitmq_password', decrypt=True, region='us-east-1') }}"
+mysql_root_password: Roboshop@1
+rabbitmq_user: roboshop
+rabbitmq_pass: roboshop123
